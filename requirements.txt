@@ -1,0 +1,6 @@
+ultralytics>=8.4.0,<9
+pandas
+matplotlib
+pillow
+pyyaml
+notebook
